@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bakır Sofra: Geleneksel Yemek Tarifleri</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;800&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Bakır Sofra</h1>
+<p>Anadolu mutfağından tarifler, ölçüler ve sofra gelenekleri.</p>
+<nav><a href="#tarifler">Tarifler</a><a href="#kultur">Mutfak kültürü</a><a href="#olcu">Ölçü ve süreler</a><a href="#gonder">Tarif gönder</a></nav>
+</header>
+<main>
+<h2 id="tarifler">Tarifler</h2>
+<div id="liste"></div>
+
+<h2 id="kultur">Mutfak kültürü</h2>
+<h3>İmece usulü kışlık hazırlık</h3>
+<p>Yaz sonunda komşular bir araya gelip salça, tarhana, erişte ve kurutmalık hazırlar. İş bölüşülür, sofra paylaşılır.</p>
+<h3>Yer sofrası ve ikram</h3>
+<p>Ortak sahandan yemek ve misafire önce ikram etmek, birçok yörede süren bir gelenektir.</p>
+
+<h2 id="olcu">Ölçü dönüştürücü</h2>
+<div class="row">
+<label>Miktar<input id="miktar" type="number" value="1" min="0" step="0.25"></label>
+<label>Ölçü<select id="birim"></select></label>
+<label>Malzeme<select id="malzeme"></select></label>
+</div>
+<output id="sonuc" aria-live="polite"></output>
+<p>Gram değerleri yaklaşıktır; kabın doluluğuna ve malzemeye göre değişir.</p>
+<div class="scroll"><table id="olcuTablo"></table></div>
+
+<h2>Pişirme süreleri</h2>
+<div class="scroll"><table id="sure"></table></div>
+<p>Süreler yaklaşıktır. Tavuğun en kalın yerinde iç sıcaklık en az 74 °C olmalıdır.</p>
+
+<h2 id="gonder">Tarif gönder</h2>
+<form id="form">
+<label>Tarifin adı<input name="ad" required maxlength="80"></label>
+<label>Yöre<input name="yore" maxlength="60"></label>
+<label>Malzemeler (her satıra bir tane)<textarea name="malz" rows="4" required></textarea></label>
+<label>Yapılışı<textarea name="yap" rows="5" required></textarea></label>
+<p><button>Tarifi ekle</button></p>
+<p id="durum" role="status"></p>
+</form>
+<p>Eklediğiniz tarifler yalnızca bu tarayıcıda saklanır, başkaları göremez.</p>
+</main>
+<footer>Bakır Sofra</footer>
+<script src="script.js"></script>
+</body>
+</html>
