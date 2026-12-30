@@ -1,7 +1,9 @@
 # Geleneksel Yemek Tarifleri ve Mutfak Kültürü Sitesi
 
 ## Çalıştırma
-ZIP dosyasını klasöre çıkarın ve index.html dosyasını tarayıcıda açın.
+1. GitHub sayfasında yeşil "Code" düğmesine, ardından "Download ZIP" seçeneğine tıklayın.
+2. İnen ZIP dosyasını bir klasöre çıkarın.
+3. Klasördeki index.html dosyasını çift tıklayarak tarayıcıda açın.
 
 ## Dosyalar
 - index.html: sayfa yapısı
