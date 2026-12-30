@@ -1,5 +1,8 @@
 # Geleneksel Yemek Tarifleri ve Mutfak Kültürü Sitesi
 
+## Canlı Site
+https://aysegok.github.io/geleneksel-yemek-tarifleri-ve-mutfak-kultur-sitesi/
+
 ## Çalıştırma
 1. GitHub sayfasında yeşil "Code" düğmesine, ardından "Download ZIP" seçeneğine tıklayın.
 2. İnen ZIP dosyasını bir klasöre çıkarın.
